@@ -1,0 +1,1 @@
+# smartElderlyCareWeb前端项目 - Vue3 + Element-Plus## Hello World 示例```vue<template>  <div class="hello">    <h1>{{ message }}</h1>  </div></template><script setup>import { ref } from 'vue'const message = ref('Hello World!')</script><style scoped>.hello {  text-align: center;  margin-top: 100px;}</style>```
