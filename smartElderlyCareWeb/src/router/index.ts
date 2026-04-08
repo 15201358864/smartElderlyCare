@@ -37,6 +37,61 @@ const routes: RouteRecordRaw[] = [
         name: 'Setting',
         component: () => import('@/pages/Setting.vue'),
         meta: { title: '系统设置', icon: 'Setting' }
+      },
+      {
+        path: 'marketing',
+        name: 'Marketing',
+        meta: { title: '营销管理', icon: 'TrendCharts' },
+        children: [
+          {
+            path: 'sales-follow-up',
+            name: 'SalesFollowUp',
+            component: () => import('@/pages/marketing/SalesFollowUp.vue'),
+            meta: { title: '销售跟进', icon: 'Timer' }
+          },
+          {
+            path: 'room-status',
+            name: 'RoomStatus',
+            component: () => import('@/pages/marketing/RoomStatus.vue'),
+            meta: { title: '房态全景', icon: 'Grid' }
+          },
+          {
+            path: 'customer-management',
+            name: 'CustomerManagement',
+            component: () => import('@/pages/marketing/CustomerManagement.vue'),
+            meta: { title: '客户管理', icon: 'UserFilled' }
+          },
+          {
+            path: 'contract-management',
+            name: 'ContractManagement',
+            component: () => import('@/pages/marketing/ContractManagement.vue'),
+            meta: { title: '合同管理', icon: 'Document' }
+          },
+          {
+            path: 'public-sea-customer',
+            name: 'PublicSeaCustomer',
+            component: () => import('@/pages/marketing/PublicSeaCustomer.vue'),
+            meta: { title: '公海客户', icon: 'Global' }
+          },
+          {
+            path: 'payment-management',
+            name: 'PaymentManagement',
+            component: () => import('@/pages/marketing/PaymentManagement.vue'),
+            meta: { title: '回款管理', icon: 'Money' }
+          },
+          {
+            path: 'sales-report',
+            name: 'SalesReport',
+            component: () => import('@/pages/marketing/SalesReport.vue'),
+            meta: { title: '销售报表', icon: 'DataAnalysis' }
+          },
+          {
+            path: 'elderly-file',
+            name: 'ElderlyFile',
+            component: () => import('@/pages/marketing/ElderlyFile.vue'),
+            meta: { title: '长者档案', icon: 'Document' }
+          }
+        ]
       }
     ]
   }

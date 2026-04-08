@@ -17,15 +17,30 @@
         background-color="#001529"
         text-color="#fff"
         active-text-color="#409EFF"
+        :router="true"
       >
-        <el-menu-item
-          v-for="route in routes"
-          :key="route.path"
-          :index="route.path"
-        >
-          <el-icon :size="20"><component :is="route.meta.icon" /></el-icon>
-          <template #title>{{ route.meta.title }}</template>
-        </el-menu-item>
+        <template v-for="route in routes" :key="route.path">
+          <!-- 有子路由的菜单 -->
+          <el-sub-menu v-if="route.children && route.children.length > 0" :index="route.path">
+            <template #title>
+              <el-icon :size="20"><component :is="route.meta.icon" /></el-icon>
+              <span>{{ route.meta.title }}</span>
+            </template>
+            <el-menu-item
+              v-for="childRoute in route.children"
+              :key="childRoute.path"
+              :index="childRoute.path"
+            >
+              <el-icon :size="16"><component :is="childRoute.meta.icon" /></el-icon>
+              <span>{{ childRoute.meta.title }}</span>
+            </el-menu-item>
+          </el-sub-menu>
+          <!-- 没有子路由的菜单 -->
+          <el-menu-item v-else :index="route.path">
+            <el-icon :size="20"><component :is="route.meta.icon" /></el-icon>
+            <template #title>{{ route.meta.title }}</template>
+          </el-menu-item>
+        </template>
       </el-menu>
     </el-aside>
     
@@ -84,7 +99,11 @@ import {
   Setting,
   Menu,
   ArrowDown,
-  SwitchButton
+  SwitchButton,
+  TrendCharts,
+  Timer,
+  Grid,
+  UserFilled
 } from '@element-plus/icons-vue'
 
 const route = useRoute()
