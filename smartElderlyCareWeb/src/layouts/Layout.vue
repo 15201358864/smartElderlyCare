@@ -29,7 +29,7 @@
             <el-menu-item
               v-for="childRoute in route.children"
               :key="childRoute.path"
-              :index="childRoute.path"
+              :index="`${route.path}/${childRoute.path}`"
             >
               <el-icon :size="16"><component :is="childRoute.meta.icon" /></el-icon>
               <span>{{ childRoute.meta.title }}</span>
