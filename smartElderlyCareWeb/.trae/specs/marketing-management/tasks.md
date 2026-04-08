@@ -94,7 +94,7 @@
   - `programmatic` TR-8.2: 档案修改操作成功执行
   - `programmatic` TR-8.3: 导入导出功能正常
 
-## [/] 任务 9: 销售员管理模块
+## [x] 任务 9: 销售员管理模块
 - **Priority**: P1
 - **Depends On**: None
 - **Description**:
@@ -107,7 +107,7 @@
   - `programmatic` TR-9.2: 销售员管理操作正常
   - `programmatic` TR-9.3: 数据导出功能正常
 
-## [ ] 任务 10: 系统集成与测试
+## [x] 任务 10: 系统集成与测试
 - **Priority**: P0
 - **Depends On**: 任务 1-9
 - **Description**:

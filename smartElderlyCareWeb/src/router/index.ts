@@ -90,6 +90,12 @@ const routes: RouteRecordRaw[] = [
             name: 'ElderlyFile',
             component: () => import('@/pages/marketing/ElderlyFile.vue'),
             meta: { title: '长者档案', icon: 'Document' }
+          },
+          {
+            path: 'salesman-management',
+            name: 'SalesmanManagement',
+            component: () => import('@/pages/marketing/SalesmanManagement.vue'),
+            meta: { title: '销售员管理', icon: 'User' }
           }
         ]
       }
