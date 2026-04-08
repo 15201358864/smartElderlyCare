@@ -103,7 +103,11 @@ import {
   TrendCharts,
   Timer,
   Grid,
-  UserFilled
+  UserFilled,
+  Document,
+  Global,
+  Money,
+  DataAnalysis
 } from '@element-plus/icons-vue'
 
 const route = useRoute()
