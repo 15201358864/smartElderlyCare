@@ -18,25 +18,7 @@ const routes: RouteRecordRaw[] = [
         path: 'home',
         name: 'Home',
         component: () => import('@/pages/Home.vue'),
-        meta: { title: '首页', icon: 'House' }
-      },
-      {
-        path: 'user',
-        name: 'User',
-        component: () => import('@/pages/User.vue'),
-        meta: { title: '用户管理', icon: 'User' }
-      },
-      {
-        path: 'role',
-        name: 'Role',
-        component: () => import('@/pages/Role.vue'),
-        meta: { title: '角色管理', icon: 'Key' }
-      },
-      {
-        path: 'setting',
-        name: 'Setting',
-        component: () => import('@/pages/Setting.vue'),
-        meta: { title: '系统设置', icon: 'Setting' }
+        meta: { title: '工作台', icon: 'DataBoard' }
       },
       {
         path: 'marketing',
@@ -47,7 +29,7 @@ const routes: RouteRecordRaw[] = [
             path: 'sales-follow-up',
             name: 'SalesFollowUp',
             component: () => import('@/pages/marketing/SalesFollowUp.vue'),
-            meta: { title: '销售跟进', icon: 'Timer' }
+            meta: { title: '销售跟进', icon: 'Phone' }
           },
           {
             path: 'room-status',
@@ -65,13 +47,13 @@ const routes: RouteRecordRaw[] = [
             path: 'contract-management',
             name: 'ContractManagement',
             component: () => import('@/pages/marketing/ContractManagement.vue'),
-            meta: { title: '合同管理', icon: 'Document' }
+            meta: { title: '合同签约', icon: 'Stamp' }
           },
           {
             path: 'public-sea-customer',
             name: 'PublicSeaCustomer',
             component: () => import('@/pages/marketing/PublicSeaCustomer.vue'),
-            meta: { title: '公海客户', icon: 'Global' }
+            meta: { title: '公海客户', icon: 'Promotion' }
           },
           {
             path: 'payment-management',
@@ -89,13 +71,38 @@ const routes: RouteRecordRaw[] = [
             path: 'elderly-file',
             name: 'ElderlyFile',
             component: () => import('@/pages/marketing/ElderlyFile.vue'),
-            meta: { title: '长者档案', icon: 'Document' }
+            meta: { title: '长者档案', icon: 'Notebook' }
           },
           {
             path: 'salesman-management',
             name: 'SalesmanManagement',
             component: () => import('@/pages/marketing/SalesmanManagement.vue'),
-            meta: { title: '销售员管理', icon: 'User' }
+            meta: { title: '销售员管理', icon: 'Avatar' }
+          }
+        ]
+      },
+      {
+        path: 'system',
+        name: 'System',
+        meta: { title: '系统管理', icon: 'Setting' },
+        children: [
+          {
+            path: 'user',
+            name: 'User',
+            component: () => import('@/pages/User.vue'),
+            meta: { title: '用户管理', icon: 'User' }
+          },
+          {
+            path: 'role',
+            name: 'Role',
+            component: () => import('@/pages/Role.vue'),
+            meta: { title: '角色管理', icon: 'Key' }
+          },
+          {
+            path: 'setting',
+            name: 'Setting',
+            component: () => import('@/pages/Setting.vue'),
+            meta: { title: '系统设置', icon: 'Setting' }
           }
         ]
       }
