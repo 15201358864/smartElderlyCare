@@ -107,16 +107,11 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useUserStore } from '@/stores/user'
 import {
-  House,
   User,
-  Key,
   Setting,
-  Menu,
   ArrowDown,
   SwitchButton,
   TrendCharts,
-  Timer,
-  Grid,
   UserFilled,
   Document,
   Promotion,
@@ -126,27 +121,13 @@ import {
   Bell,
   Fold,
   Expand,
-  FirstAidKit,
-  Calendar,
-  Tickets,
-  DataBoard,
-  Opportunity,
-  List,
-  Avatar,
   Phone,
-  ChatDotRound,
-  PieChart,
-  Histogram,
+  Grid,
+  Key,
+  DataBoard,
+  Avatar,
   Notebook,
-  Briefcase,
-  Stamp,
-  Collection,
-  EditPen,
-  Search,
-  Download,
-  Upload,
-  VideoCamera,
-  Promotion
+  Stamp
 } from '@element-plus/icons-vue'
 
 const route = useRoute()

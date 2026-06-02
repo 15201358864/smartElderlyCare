@@ -65,7 +65,7 @@
                   删除
                 </el-button>
                 <el-button size="small" @click="handleVideoCall(scope.row)">
-                  <el-icon><Video /></el-icon>
+                  <el-icon><VideoCamera /></el-icon>
                   视频通话
                 </el-button>
               </template>
@@ -375,7 +375,7 @@
 
 <script setup lang="ts">
 import { ref, reactive } from 'vue'
-import { Plus, Edit, Delete, View, Upload, Download, Video } from '@element-plus/icons-vue'
+import { Plus, Edit, Delete, View, Upload, Download, VideoCamera } from '@element-plus/icons-vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 
 // 活跃标签
